@@ -21,7 +21,7 @@ Built from the support engineer's point of view: every failure comes with its ca
 Requires Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/<your-username>/openai-api-health-monitor.git
+git clone https://github.com/<dkupresanin>/openai-api-health-monitor.git
 cd openai-api-health-monitor
 
 # Demo: simulate 24 hours of checks, no API key needed
